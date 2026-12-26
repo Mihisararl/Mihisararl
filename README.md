@@ -10,7 +10,7 @@
   <a href="mailto:lihiniranasinha025@gmail.com">
     <img src="https://img.shields.io/badge/Email-lihiniranasinha025%40gmail.com-purple?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
-  <a href="www.linkedin.com/in/lihini-mihisara-71a638309/" target="_blank">
+  <a href="https://www.linkedin.com/in/lihini-mihisara-71a638309/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://github.com/mihisararl" target="_blank">
