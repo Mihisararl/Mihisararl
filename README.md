@@ -100,7 +100,7 @@
 </div>
 
 <p align="center">
-  <i>💜 Each purple box represents a day you made a contribution!</i>
+  <i>💜 Each purple box represents a day that made a contribution!</i>
 </p>
 
 
